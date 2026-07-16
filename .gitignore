@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Data files (too large for git; use git-lfs)
+data/*.jsonl
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Model weights (large, use git-lfs)
+*.safetensors
+*.bin
+
+# Environment
+.env
+*.env.local
+
+# Temp
+tmp/
+temp/
+*.tmp
