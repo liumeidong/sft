@@ -1,0 +1,10 @@
+{
+  "novel_v6": {
+    "file_name": "novel_v6.jsonl",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "instruction",
+      "response": "output"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "novel_v6": {
+    "file_name": "novel_v6_entities.jsonl",
+    "formatting": "alpaca",
+    "columns": {
+      "prompt": "instruction",
+      "query": "input",
+      "response": "output"
+    },
+    "dataset_sha1": null
+  }
+}
